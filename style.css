@@ -3,6 +3,7 @@ body {
       margin: 0;
       background-color: #f8f9fa;
       color: #333;
+      display:flexbox
     }
 
     header {
@@ -17,17 +18,12 @@ body {
       z-index: 10;
     }
 
-    .item {
-      font-size: 30px; /* ✅ Increase font size here */
-      font-weight: bold;
-      color: darkblue;
-}
-
     nav a {
-      text-decoration: none;
+      text-decoration: underline;
       color: #333;
       margin: 0 15px;
       font-weight: 500;
+      font-size: large;
     }
 
     nav a:hover {
